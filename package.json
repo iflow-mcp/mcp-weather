@@ -1,5 +1,5 @@
 {
-  "name": "@timlukahorstmann/mcp-weather",
+  "name": "@iflow-mcp/mcp-weather",
   "version": "0.4.2",
   "bin": {
     "mcp-weather": "./build/index.js"
